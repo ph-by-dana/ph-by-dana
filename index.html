@@ -8,31 +8,119 @@
 <title>ph_by.dana — photography</title>
 <style>
 :root{--ink:#171717;--paper:#f2f0eb;--white:#fff;--muted:#a7a39d;--line:rgba(255,255,255,.18);--serif:Georgia,'Times New Roman',serif;--sans:Arial,Helvetica,sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);font-weight:300}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1180px,calc(100% - 48px));margin:auto}.topbar{position:absolute;z-index:5;top:0;left:0;width:100%;display:flex;align-items:center;justify-content:space-between;padding:28px 0;border-bottom:1px solid var(--line)}.logo{font-family:var(--serif);font-size:25px;letter-spacing:.04em}.logo span{font-size:17px}.nav{display:flex;gap:28px;align-items:center;font-size:10px;letter-spacing:.17em;text-transform:uppercase}.nav a{opacity:.8}.nav a:hover{opacity:1}.lang{display:flex;gap:8px;margin-left:12px}.lang button{background:none;border:0;color:#aaa;cursor:pointer;font-size:10px;letter-spacing:.12em;padding:4px}.lang button.active{color:#fff;border-bottom:1px solid #fff}.hero{min-height:760px;height:100svh;max-height:1000px;position:relative;display:flex;align-items:end;overflow:hidden;background:linear-gradient(90deg,rgba(0,0,0,.76),rgba(0,0,0,.08)),linear-gradient(0deg,rgba(0,0,0,.72),transparent 65%),#777}.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 72% 38%,#b8b4ad 0,#77736e 23%,#343331 58%,#171717 100%);opacity:.85}.hero:after{content:"YOUR PHOTOGRAPH HERE";position:absolute;right:7%;top:45%;transform:translateY(-50%);font-size:10px;letter-spacing:.3em;color:rgba(255,255,255,.52);border:1px solid rgba(255,255,255,.25);padding:15px 20px}.hero-content{position:relative;z-index:1;padding:0 0 95px}.eyebrow{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:#c8c3bb}.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(54px,9vw,118px);line-height:.94;letter-spacing:-.045em;margin:24px 0}.hero h1 em{font-weight:400;color:#c8c3bb}.hero p{max-width:420px;line-height:1.8;color:#ddd;font-size:13px}.btn{display:inline-flex;align-items:center;gap:24px;border:1px solid rgba(255,255,255,.55);padding:17px 21px;margin-top:25px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;transition:.25s}.btn:hover{background:var(--paper);color:var(--ink)}.arrow{font-size:18px}.section{padding:120px 0}.section.light{background:var(--paper);color:var(--ink)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:48px}.kicker{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:#8c8881}.section h2{font-family:var(--serif);font-weight:400;font-size:clamp(42px,6vw,76px);line-height:1;margin:14px 0 0;letter-spacing:-.035em}.intro{max-width:330px;font-size:13px;line-height:1.8;color:#77736e}.light .intro{color:#69655f}.filters{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}.filter{border:1px solid rgba(23,23,23,.25);background:none;padding:10px 14px;font-size:9px;letter-spacing:.13em;text-transform:uppercase;cursor:pointer}.filter.active,.filter:hover{background:var(--ink);color:var(--paper)}.gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}.tile{position:relative;min-height:260px;background:linear-gradient(145deg,#aaa69f,#5b5955 65%,#252525);overflow:hidden;display:flex;align-items:end;padding:20px;color:white}.tile:nth-child(1),.tile:nth-child(4){grid-column:span 7;min-height:430px}.tile:nth-child(2),.tile:nth-child(3){grid-column:span 5;min-height:330px}.tile:nth-child(5),.tile:nth-child(6){grid-column:span 6;min-height:300px}.tile:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.68),rgba(0,0,0,.02) 72%);z-index:1}.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}.tile:hover img{transform:scale(1.035)}.tile .placeholder{position:absolute;inset:0;display:grid;place-items:center;font-size:9px;letter-spacing:.22em;color:rgba(255,255,255,.55)}.tile .tiletext{position:relative;z-index:1}.tile small{display:block;font-size:9px;letter-spacing:.2em;text-transform:uppercase;opacity:.75}.tile strong{display:block;font-family:var(--serif);font-size:30px;font-weight:400;margin-top:7px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:center}.portrait{min-height:580px;background:radial-gradient(ellipse at 50% 35%,#c7c2b8,#706d68 40%,#262626 100%);display:grid;place-items:center;color:rgba(255,255,255,.65);font-size:9px;letter-spacing:.2em}.about-copy p{font-size:14px;line-height:2;color:#d0ccc5;max-width:480px}.about-copy h2{margin-bottom:30px}.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:50px}.price{border:1px solid rgba(255,255,255,.24);padding:30px;min-height:250px}.price .time{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#b4afa7}.price .amount{font-family:var(--serif);font-size:48px;margin:28px 0 15px}.price p{font-size:12px;line-height:1.8;color:#c6c1b9}.note{font-size:11px;line-height:1.9;color:#aaa49b;margin-top:24px}.contact{background:#dedbd4;color:var(--ink);padding:110px 0}.contact-grid{display:flex;justify-content:space-between;align-items:end;gap:40px}.contact h2{font-family:var(--serif);font-size:clamp(48px,7vw,88px);font-weight:400;line-height:.95;margin:15px 0}.contact p{font-size:13px;color:#625e58;line-height:1.8;max-width:380px}.contact .btn{border-color:#171717}.contact .btn:hover{background:#171717;color:#fff}.footer{padding:25px 0;display:flex;justify-content:space-between;gap:20px;font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:#a9a49c}.hidden{display:none!important}
-@media(max-width:760px){.wrap{width:min(100% - 36px,600px)}.topbar{padding:20px 0}.nav a{display:none}.nav{gap:8px}.logo{font-size:22px}.hero{min-height:690px}.hero-content{padding-bottom:70px}.hero:after{right:5%;top:35%;font-size:8px}.section{padding:82px 0}.section-head{display:block}.intro{margin-top:22px}.gallery{gap:9px}.tile,.tile:nth-child(n){grid-column:span 6;min-height:240px}.tile:nth-child(1),.tile:nth-child(4){min-height:310px}.tile strong{font-size:23px}.about-grid{grid-template-columns:1fr;gap:35px}.portrait{min-height:420px}.prices{grid-template-columns:1fr}.price{min-height:0}.contact-grid{display:block}.contact .btn{margin-top:12px}.footer{flex-direction:column}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);font-weight:300}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.wrap{width:min(1180px,calc(100% - 48px));margin:auto}
+.topbar{position:absolute;z-index:5;top:0;left:0;width:100%;display:flex;align-items:center;justify-content:space-between;padding:28px 0;border-bottom:1px solid var(--line)}
+.logo{font-family:var(--serif);font-size:25px;letter-spacing:.04em}
+.logo span{font-size:17px}
+.nav{display:flex;gap:28px;align-items:center;font-size:10px;letter-spacing:.17em;text-transform:uppercase}
+.nav a{opacity:.8}
+.nav a:hover{opacity:1}
+.lang{display:flex;gap:8px;margin-left:12px}
+.lang button{background:none;border:0;color:#aaa;cursor:pointer;font-size:10px;letter-spacing:.12em;padding:4px}
+.lang button.active{color:#fff;border-bottom:1px solid #fff}
+.hero{min-height:760px;height:100svh;max-height:1000px;position:relative;display:flex;align-items:end;overflow:hidden;background:linear-gradient(90deg,rgba(0,0,0,.76),rgba(0,0,0,.08)),linear-gradient(0deg,rgba(0,0,0,.72),transparent 65%),#777}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 72% 38%,#b8b4ad 0,#77736e 23%,#343331 58%,#171717 100%);opacity:.85}
+.hero:after{content:"";position:absolute;right:7%;top:45%;transform:translateY(-50%);font-size:10px;letter-spacing:.3em;color:rgba(255,255,255,.52);border:1px solid rgba(255,255,255,.25);padding:15px 20px}
+.hero-content{position:relative;z-index:1;padding:0 0 95px}
+.eyebrow{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:#c8c3bb}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(54px,9vw,118px);line-height:.94;letter-spacing:-.045em;margin:24px 0}
+.hero h1 em{font-weight:400;color:#c8c3bb}
+.hero p{max-width:420px;line-height:1.8;color:#ddd;font-size:13px}
+.btn{display:inline-flex;align-items:center;gap:24px;border:1px solid rgba(255,255,255,.55);padding:17px 21px;margin-top:25px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;transition:.25s}
+.btn:hover{background:var(--paper);color:var(--ink)}
+.arrow{font-size:18px}
+.section{padding:120px 0}
+.section.light{background:var(--paper);color:var(--ink)}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:48px}
+.kicker{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:#8c8881}
+.section h2{font-family:var(--serif);font-weight:400;font-size:clamp(42px,6vw,76px);line-height:1;margin:14px 0 0;letter-spacing:-.035em}
+.intro{max-width:330px;font-size:13px;line-height:1.8;color:#77736e}
+.light .intro{color:#69655f}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
+.filter{border:1px solid rgba(23,23,23,.25);background:none;padding:10px 14px;font-size:9px;letter-spacing:.13em;text-transform:uppercase;cursor:pointer}
+.filter.active,.filter:hover{background:var(--ink);color:var(--paper)}
+.gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
+.tile{position:relative;min-height:260px;background:linear-gradient(145deg,#aaa69f,#5b5955 65%,#252525);overflow:hidden;display:flex;align-items:end;padding:20px;color:white}
+.tile:nth-child(1),.tile:nth-child(4){grid-column:span 7;min-height:430px}
+.tile:nth-child(2),.tile:nth-child(3){grid-column:span 5;min-height:330px}
+.tile:nth-child(5){grid-column:span 6;min-height:300px}
+.tile:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.68),rgba(0,0,0,.02) 72%);z-index:1;pointer-events:none}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.tile:hover img{transform:scale(1.035)}
+.tile .tiletext{position:relative;z-index:1}
+.tile small{display:block;font-size:9px;letter-spacing:.2em;text-transform:uppercase;opacity:.75}
+.tile strong{display:block;font-family:var(--serif);font-size:30px;font-weight:400;margin-top:7px}
+.about-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:9%;align-items:center}
+.portrait{width:100%;max-width:520px;margin:auto;min-height:0;overflow:hidden;background:#262626}
+.portrait img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain}
+.about-copy p{font-size:14px;line-height:2;color:#d0ccc5;max-width:480px}
+.about-copy h2{margin-bottom:30px}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:50px}
+.price{border:1px solid rgba(255,255,255,.24);padding:30px;min-height:250px}
+.price .time{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#b4afa7}
+.price .amount{font-family:var(--serif);font-size:48px;margin:28px 0 15px}
+.price p{font-size:12px;line-height:1.8;color:#c6c1b9}
+.note{font-size:11px;line-height:1.9;color:#aaa49b;margin-top:24px}
+.contact{background:#dedbd4;color:var(--ink);padding:110px 0}
+.contact-grid{display:flex;justify-content:space-between;align-items:end;gap:40px}
+.contact h2{font-family:var(--serif);font-size:clamp(48px,7vw,88px);font-weight:400;line-height:.95;margin:15px 0}
+.contact p{font-size:13px;color:#625e58;line-height:1.8;max-width:380px}
+.contact .btn{border-color:#171717}
+.contact .btn:hover{background:#171717;color:#fff}
+.footer{padding:25px 0;display:flex;justify-content:space-between;gap:20px;font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:#a9a49c}
+.hidden{display:none!important}
+@media(max-width:760px){
+ .wrap{width:min(100% - 36px,600px)}
+ .topbar{padding:20px 0}
+ .nav a{display:none}
+ .nav{gap:8px}
+ .logo{font-size:22px}
+ .hero{min-height:690px}
+ .hero-content{padding-bottom:70px}
+ .hero:after{right:5%;top:35%;font-size:8px}
+ .section{padding:82px 0}
+ .section-head{display:block}
+ .intro{margin-top:22px}
+ .gallery{gap:9px}
+ .tile,.tile:nth-child(n){grid-column:span 6;min-height:240px}
+ .tile:nth-child(1),.tile:nth-child(4){min-height:310px}
+ .tile strong{font-size:23px}
+ .about-grid{grid-template-columns:1fr;gap:35px}
+ .portrait{width:100%;max-width:430px;min-height:0}
+ .portrait img{width:100%;height:auto;object-fit:contain}
+ .prices{grid-template-columns:1fr}
+ .price{min-height:0}
+ .contact-grid{display:block}
+ .contact .btn{margin-top:12px}
+ .footer{flex-direction:column}
+}
 </style>
 </head>
 <body>
 <header class="topbar wrap">
-  <a class="logo" href="#home">ph_by.dana <span>♡</span></a>
-  <nav class="nav">
-    <a href="#portfolio" data-i18n="navPortfolio">Портфоліо</a>
-    <a href="#about" data-i18n="navAbout">Про мене</a>
-    <a href="#services" data-i18n="navServices">Послуги</a>
-    <a href="#contact" data-i18n="navContact">Контакти</a>
-    <div class="lang"><button class="active" data-lang="uk">UA</button><button data-lang="en">EN</button></div>
-  </nav>
+ <a class="logo" href="#home">ph_by.dana <span>♡</span></a>
+ <nav class="nav">
+  <a href="#portfolio" data-i18n="navPortfolio">Портфоліо</a>
+  <a href="#about" data-i18n="navAbout">Про мене</a>
+  <a href="#services" data-i18n="navServices">Послуги</a>
+  <a href="#contact" data-i18n="navContact">Контакти</a>
+  <div class="lang"><button class="active" data-lang="uk">UA</button><button data-lang="en">EN</button></div>
+ </nav>
 </header>
 <main>
 <section class="hero" id="home">
-  <div class="wrap hero-content">
-    <div class="eyebrow" data-i18n="heroEyebrow">ФОТОГРАФІЯ · ЛЮДИ · ІСТОРІЇ</div>
-    <h1>Дана<br><em>Мусійчук</em></h1>
-    <p data-i18n="heroText">Зберігаю справжні емоції, деталі та моменти, до яких хочеться повертатися.</p>
-    <a class="btn" href="#portfolio"><span data-i18n="heroButton">Переглянути портфоліо</span><span class="arrow">↗</span></a>
-  </div>
+ <div class="wrap hero-content">
+  <div class="eyebrow" data-i18n="heroEyebrow">ФОТОГРАФІЯ · ЛЮДИ · ІСТОРІЇ</div>
+  <h1>Дана<br><em>Мусійчук</em></h1>
+  <p data-i18n="heroText">Зберігаю справжні емоції, деталі та моменти, до яких хочеться повертатися.</p>
+  <a class="btn" href="#portfolio"><span data-i18n="heroButton">Переглянути портфоліо</span><span class="arrow">↗</span></a>
+ </div>
 </section>
-
 <section class="section light" id="portfolio">
  <div class="wrap">
   <div class="section-head"><div><div class="kicker" data-i18n="portfolioKicker">ВИБРАНІ РОБОТИ</div><h2 data-i18n="portfolioTitle">Портфоліо</h2></div><p class="intro" data-i18n="portfolioIntro">Кожна зйомка — окрема історія. Тут зібрані кадри, які найкраще передають мій погляд.</p></div>
@@ -52,7 +140,6 @@
   </div>
  </div>
 </section>
-
 <section class="section" id="about">
  <div class="wrap about-grid">
   <div class="portrait"><img src="assets/photographer-dana.webp" alt="Дана — фотограф"></div>
@@ -62,7 +149,6 @@
   </div>
  </div>
 </section>
-
 <section class="section light" id="services">
  <div class="wrap">
   <div class="section-head"><div><div class="kicker" data-i18n="servicesKicker">ЗНАЙДЕМО ВАШ ФОРМАТ</div><h2 data-i18n="servicesTitle">Послуги та ціни</h2></div><p class="intro" data-i18n="servicesIntro">Допоможу підібрати формат зйомки, локацію та настрій.</p></div>
@@ -74,7 +160,6 @@
   <p class="note" data-i18n="priceNote">Готовність фото — 7–10 днів. Термінова обробка за 3 дні — 750 ₴ додатково. Студія, локації, візаж і стилізація оплачуються окремо. Бронювання дати — після передоплати 500 ₴.</p>
  </div>
 </section>
-
 <section class="contact" id="contact">
  <div class="wrap contact-grid">
   <div><div class="kicker" data-i18n="contactKicker">ВАША ІСТОРІЯ ПОЧИНАЄТЬСЯ ТУТ</div><h2 data-i18n="contactTitle">Створімо<br>щось справжнє.</h2><p data-i18n="contactText">Напишіть мені — обговоримо вашу ідею, підберемо формат і сплануємо зйомку.</p></div>
@@ -85,12 +170,39 @@
 <footer class="footer wrap"><span>© <span id="year"></span> ph_by.dana</span><span data-i18n="footer">Дана Мусійчук · Фотографія з душею</span><a href="#home">↑ TOP</a></footer>
 <script>
 const translations={
-uk:{navPortfolio:"Портфоліо",navAbout:"Про мене",navServices:"Послуги",navContact:"Контакти",heroEyebrow:"ФОТОГРАФІЯ · ЛЮДИ · ІСТОРІЇ",heroText:"Зберігаю справжні емоції, деталі та моменти, до яких хочеться повертатися.",heroButton:"Переглянути портфоліо",portfolioKicker:"ВИБРАНІ РОБОТИ",portfolioTitle:"Портфоліо",portfolioIntro:"Кожна зйомка — окрема історія. Тут зібрані кадри, які найкраще передають мій погляд.",all:"Усі",family:"Сімейні",portrait:"Портрети",children:"Дитячі",love:"Love Story",familyStory:"Тепло бути разом",portraitStory:"Твоя історія",childrenStory:"Маленькі миті",loveStory:"Бути поруч",familyStory2:"Ваші люди",portraitStory2:"У власному ритмі",aboutKicker:"ТРОХИ ПРО МЕНЕ",aboutTitle:"За кадром",aboutText:"Я Дана — фотограф. Люблю живі емоції, природні моменти й фотографії, у яких можна впізнати себе. Для мене зйомка — це не про ідеальну позу, а про атмосферу, комфорт і вашу справжню історію.",aboutText2:"Допоможу з підготовкою, референсами та настроєм зйомки, щоб вам залишилося просто бути собою.",servicesKicker:"ЗНАЙДЕМО ВАШ ФОРМАТ",servicesTitle:"Послуги та ціни",servicesIntro:"Допоможу підібрати формат зйомки, локацію та настрій.",halfHour:"30 ХВИЛИН",halfDesc:"25–30 фото з кольорокорекцією.",oneHour:"1 ГОДИНА",oneDesc:"60 фото з кольорокорекцією та легкою ретушшю. 1–2 образи.",twoHours:"2 ГОДИНИ",twoDesc:"До 100 фото, 2–3 образи, можлива зміна локації. Відео 30–60 секунд у подарунок.",priceNote:"Готовність фото — 7–10 днів. Термінова обробка за 3 дні — 750 ₴ додатково. Студія, локації, візаж і стилізація оплачуються окремо. Бронювання дати — після передоплати 500 ₴.",contactKicker:"ВАША ІСТОРІЯ ПОЧИНАЄТЬСЯ ТУТ",contactTitle:"Створімо<br>щось справжнє.",contactText:"Напишіть мені — обговоримо вашу ідею, підберемо формат і сплануємо зйомку.",contactButton:"Написати в Instagram",footer:"Дана Мусійчук · Фотографія з душею"},
-en:{navPortfolio:"Portfolio",navAbout:"About",navServices:"Services",navContact:"Contact",heroEyebrow:"PHOTOGRAPHY · PEOPLE · STORIES",heroText:"I capture genuine emotions, little details and moments worth coming back to.",heroButton:"Explore portfolio",portfolioKicker:"SELECTED WORK",portfolioTitle:"Portfolio",portfolioIntro:"Every photoshoot tells a different story. A selection of images that reflects the way I see the world.",all:"All",family:"Family",portrait:"Portraits",children:"Children",love:"Love Story",familyStory:"Together is home",portraitStory:"Your story",childrenStory:"Little moments",loveStory:"Close to you",familyStory2:"Your people",portraitStory2:"In your own rhythm",aboutKicker:"A LITTLE ABOUT ME",aboutTitle:"Behind the lens",aboutText:"I'm Dana, a photographer. I love genuine emotions, natural moments and photographs where you can recognise yourself. For me, a photoshoot isn't about a perfect pose — it's about atmosphere, comfort and your real story.",aboutText2:"I'll help with preparation, references and the mood of the session, so you can simply be yourself.",servicesKicker:"FIND YOUR SESSION",servicesTitle:"Services & pricing",servicesIntro:"I'll help you choose the session format, location and mood.",halfHour:"30 MINUTES",halfDesc:"25–30 colour-corrected photographs.",oneHour:"1 HOUR",oneDesc:"60 colour-corrected photos with light retouching. 1–2 outfits.",twoHours:"2 HOURS",twoDesc:"Up to 100 photos, 2–3 outfits and a possible location change. A 30–60 sec video gift.",priceNote:"Delivery: 7–10 days. 3-day express editing: +750 UAH. Studio, paid locations, makeup and styling are charged separately. A 500 UAH deposit secures your date.",contactKicker:"YOUR STORY STARTS HERE",contactTitle:"Let's create<br>something real.",contactText:"Send me a message — let's discuss your idea, choose a format and plan your photoshoot.",contactButton:"Message on Instagram",footer:"Dana Musiichuk · Photography with feeling"}
+uk:{
+navPortfolio:"Портфоліо",navAbout:"Про мене",navServices:"Послуги",navContact:"Контакти",
+heroEyebrow:"ФОТОГРАФІЯ · ЛЮДИ · ІСТОРІЇ",heroText:"Зберігаю справжні емоції, деталі та моменти, до яких хочеться повертатися.",heroButton:"Переглянути портфоліо",
+portfolioKicker:"ВИБРАНІ РОБОТИ",portfolioTitle:"Портфоліо",portfolioIntro:"Кожна зйомка — окрема історія. Тут зібрані кадри, які найкраще передають мій погляд.",
+all:"Усі",family:"Сімейні",portrait:"Портрети",children:"Дитячі",love:"Love Story",familyStory:"Тепло бути разом",portraitStory:"Твоя історія",childrenStory:"Маленькі миті",loveStory:"Бути поруч",
+aboutKicker:"ТРОХИ ПРО МЕНЕ",aboutTitle:"За кадром",aboutText:"Я Дана — фотограф. Люблю живі емоції, природні моменти й фотографії, у яких можна впізнати себе. Для мене зйомка — це не про ідеальну позу, а про атмосферу, комфорт і вашу справжню історію.",aboutText2:"Допоможу з підготовкою, референсами та настроєм зйомки, щоб вам залишилося просто бути собою.",
+servicesKicker:"ЗНАЙДЕМО ВАШ ФОРМАТ",servicesTitle:"Послуги та ціни",servicesIntro:"Допоможу підібрати формат зйомки, локацію та настрій.",halfHour:"30 ХВИЛИН",halfDesc:"25–30 фото з кольорокорекцією.",oneHour:"1 ГОДИНА",oneDesc:"60 фото з кольорокорекцією та легкою ретушшю. 1–2 образи.",twoHours:"2 ГОДИНИ",twoDesc:"До 100 фото, 2–3 образи, можлива зміна локації. Відео 30–60 секунд у подарунок.",
+priceNote:"Готовність фото — 7–10 днів. Термінова обробка за 3 дні — 750 ₴ додатково. Студія, локації, візаж і стилізація оплачуються окремо. Бронювання дати — після передоплати 500 ₴.",
+contactKicker:"ВАША ІСТОРІЯ ПОЧИНАЄТЬСЯ ТУТ",contactTitle:"Створімо<br>щось справжнє.",contactText:"Напишіть мені — обговоримо вашу ідею, підберемо формат і сплануємо зйомку.",contactButton:"Написати в Instagram",footer:"Дана Мусійчук · Фотографія з душею"
+},
+en:{
+navPortfolio:"Portfolio",navAbout:"About",navServices:"Services",navContact:"Contact",
+heroEyebrow:"PHOTOGRAPHY · PEOPLE · STORIES",heroText:"I capture genuine emotions, little details and moments worth coming back to.",heroButton:"Explore portfolio",
+portfolioKicker:"SELECTED WORK",portfolioTitle:"Portfolio",portfolioIntro:"Every photoshoot tells a different story. A selection of images that reflects the way I see the world.",
+all:"All",family:"Family",portrait:"Portraits",children:"Children",love:"Love Story",familyStory:"Together is home",portraitStory:"Your story",childrenStory:"Little moments",loveStory:"Close to you",
+aboutKicker:"A LITTLE ABOUT ME",aboutTitle:"Behind the lens",aboutText:"I'm Dana, a photographer. I love genuine emotions, natural moments and photographs where you can recognise yourself. For me, a photoshoot isn't about a perfect pose — it's about atmosphere, comfort and your real story.",aboutText2:"I'll help with preparation, references and the mood of the session, so you can simply be yourself.",
+servicesKicker:"FIND YOUR SESSION",servicesTitle:"Services & pricing",servicesIntro:"I'll help you choose the session format, location and mood.",halfHour:"30 MINUTES",halfDesc:"25–30 colour-corrected photographs.",oneHour:"1 HOUR",oneDesc:"60 colour-corrected photos with light retouching. 1–2 outfits.",twoHours:"2 HOURS",twoDesc:"Up to 100 photos, 2–3 outfits and a possible location change. A 30–60 sec video gift.",
+priceNote:"Delivery: 7–10 days. 3-day express editing: +750 UAH. Studio, paid locations, makeup and styling are charged separately. A 500 UAH deposit secures your date.",
+contactKicker:"YOUR STORY STARTS HERE",contactTitle:"Let's create<br>something real.",contactText:"Send me a message — let's discuss your idea, choose a format and plan your photoshoot.",contactButton:"Message on Instagram",footer:"Dana Musiichuk · Photography with feeling"
+}
 };
-function setLang(lang){document.documentElement.lang=lang;document.querySelectorAll("[data-lang]").forEach(b=>b.classList.toggle("active",b.dataset.lang===lang));document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(translations[lang][key])el.innerHTML=translations[lang][key]});}
+function setLang(lang){
+ document.documentElement.lang=lang;
+ document.querySelectorAll("[data-lang]").forEach(b=>b.classList.toggle("active",b.dataset.lang===lang));
+ document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(translations[lang][key])el.innerHTML=translations[lang][key]});
+}
 document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
-document.querySelectorAll(".filter").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));b.classList.add("active");document.querySelectorAll(".tile").forEach(t=>t.classList.toggle("hidden",b.dataset.filter!=="all"&&t.dataset.category!==b.dataset.filter));}));
+document.querySelectorAll(".filter").forEach(b=>b.addEventListener("click",()=>{
+ document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));
+ b.classList.add("active");
+ document.querySelectorAll(".tile").forEach(t=>t.classList.toggle("hidden",b.dataset.filter!=="all"&&t.dataset.category!==b.dataset.filter));
+}));
 document.getElementById("year").textContent=new Date().getFullYear();
 </script>
-</body></html>
+</body>
+</html>
